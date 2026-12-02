@@ -29,6 +29,9 @@ body {
   background-color: #1e293b;
   border-bottom: 1px solid #334155;
   display: flex;
+  position: sticky;
+  top: 0;
+  z-index: 50;
   justify-content: space-between;
   align-items: center;
   padding: 0 2rem;
@@ -50,7 +53,7 @@ body {
 .nav-links {
   display: flex;
   align-items: center;
-  gap: 1.5rem;
+  gap: 0.8rem;
 }
 
 .nav-links a {
@@ -58,7 +61,7 @@ body {
   text-decoration: none;
   font-size: 0.95rem;
   font-weight: 500;
-  padding: 0.5rem 0.75rem;
+  padding: 0.5rem 0.65rem;
   border-radius: 6px;
   transition: all 0.2s ease;
 }
@@ -73,7 +76,7 @@ body {
   background-color: #38bdf8;
   color: #0f172a;
   border: none;
-  padding: 0.45rem 0.9rem;
+  padding: 0.45rem 0.75rem;
   border-radius: 6px;
   font-weight: 700;
   font-size: 0.85rem;
@@ -108,6 +111,10 @@ body {
 .genre-rpg { border-left-color: #f59e0b; }
 .genre-action { border-left-color: #ef4444; }
 .genre-strategy { border-left-color: #10b981; }
+.genre-adventure { border-left-color: #8b5cf6; }
+.genre-simulation { border-left-color: #3b82f6; }
+.genre-puzzles { border-left-color: #f97316; }
+.genre-horror { border-left-color: #6d0909; }
 
 .genre-header {
   display: flex;
