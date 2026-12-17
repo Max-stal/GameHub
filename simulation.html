@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Симуляторы - GAMEHUB</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="no-scroll-body" data-page="simulation">
+
+  <header class="navbar">
+    <a href="index.html" class="logo">GAME<span>HUB</span></a>
+    <nav class="nav-links">
+      <a href="podpiska.html">Подписка</a>
+      <a href="index.html">Все жанры</a>
+      <a href="rpg.html">RPG</a>
+      <a href="action.html">Action</a>
+      <a href="strategy.html">Strategy</a>
+      <a href="adventure.html">Adventure</a>
+      <a href="simulation.html" class="active">Simulation</a>
+      <a href="puzzles.html">Puzzles</a>
+      <a href="horror.html">Horror</a>
+      <button class="add-game-btn" onclick="openAddModal()">+ Добавить игру</button>
+    </nav>
+  </header>
+
+  <main class="single-screen-container">
+    <h1 class="page-title">Жанр: Симуляторы (Simulation)</h1>
+    <div id="genreGrid" class="game-grid-single"></div>
+  </main>
+
+  <script src="games.js"></script>
+</body>
+</html>
