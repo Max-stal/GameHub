@@ -1,8 +1,8 @@
 let gamesData = [];
 let editingGameId = null;
 
-// Единый ключ хранилища — обновил до v2, чтобы автоматически подтянулись новые 70 игр
-const STORAGE_KEY = 'gamesHub_data_v2';
+// Единый ключ хранилища — обновил до v3, чтобы автоматически подтянулись новые 70 игр
+const STORAGE_KEY = 'gamesHub_data_v3';
 
 document.addEventListener('DOMContentLoaded', () => {
   initModals();
